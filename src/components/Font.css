@@ -1,0 +1,22 @@
+.text {
+  font-family: "Fira Code Retina";
+  text-align: center;
+  margin: 25px;
+  font-size: 25px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.name {
+  font-family: Dialog;
+}
+
+.number {
+  font-family: JetBrains Mono;
+}
+
+.mail {
+  font-family: MingLiU_HKSCS-ExtB ;
+}
