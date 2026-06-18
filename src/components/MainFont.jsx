@@ -1,10 +1,10 @@
 import './MainFont.css'
-function MainFont() {
+function MainFont({cityName, country}) {
 
     return (
         <>
             <div className='text'>
-                <h1>React is a miracle!</h1>
+                <h1>{cityName}, {country}!</h1>
             </div>
 
         </>

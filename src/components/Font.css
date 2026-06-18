@@ -10,13 +10,15 @@
 }
 
 .name {
-  font-family: Dialog;
+  font-family: MingLiU_HKSCS-ExtB ;
 }
 
 .number {
-  font-family: JetBrains Mono;
+  font-family: Dialog;
+  text-align: left;
 }
 
 .mail {
-  font-family: MingLiU_HKSCS-ExtB ;
+  font-family: Dialog;
+  text-align: left;
 }
